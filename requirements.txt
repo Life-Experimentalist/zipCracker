@@ -1,0 +1,15 @@
+# Third-party packages
+py7zr>=0.20.0  # Specify minimum versions for security and compatibility
+rarfile>=4.0
+prettytable>=2.0.0
+colorama>=0.4.4
+tqdm>=4.62.0
+
+# Optional dependencies for enhanced functionality
+cryptography>=37.0.0  # For advanced encryption support
+psutil>=5.9.0  # For system resource monitoring
+
+# Standard library modules are not typically included in requirements.txt
+# as they come with Python installation:
+# zipfile, tarfile, gzip, sys, time, concurrent.futures,
+# itertools, string, os, calendar

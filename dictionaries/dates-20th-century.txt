@@ -1,0 +1,5 @@
+# Dates for the 20th century (1900-1999)
+
+# Generated using utils/dates_generator.py
+
+# To regenerate, run: python utils/dates_generator.py > dictionaries/dates-20th-century.txt
