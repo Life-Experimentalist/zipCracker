@@ -20,7 +20,7 @@ def generate_century_dates(
         - If include_varied is True, yields additional formats for first and last day:
             - DD-MM-YY, DD-MM-YYYY, and DD-MMM-YYYY.
         - If include_global is True, yields even more formats for first and last day:
-            - MM-DD-YYYY, YYYY/MM/DD, DD.MM.YYYY, YYYYMMDD, MM\DD\YYYY
+            - MM-DD-YYYY, YYYY/MM/DD, DD.MM.YYYY, YYYYMMDD, MM\\DD\\YYYY
         - If include_extra is True, yields even more formats for first and last day:
             - MMDDYYYY, DDMMMYY, MMM-DD-YYYY, YYYY.MM.DD
     """
