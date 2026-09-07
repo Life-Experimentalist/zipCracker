@@ -1,0 +1,27 @@
+{
+	"$schema": "https://vkrishna04.me/schemas/project-manifest.schema.json",
+	"manifestVersion": 2,
+	"tagline": "Dictionary and brute-force attacks on protected archives.",
+	"summary": "A Python tool for recovering passwords of protected ZIP, RAR, 7z and TAR archives using dictionary attacks, brute force and concurrent attacks. My take at the classic dictionary attack, with an installer that fetches wordlists and a small CLI around the attack modes.",
+	"status": "complete",
+	"icon": "SiPython",
+	"readme": true,
+	"technologies": [
+		"Python",
+		"py7zr",
+		"rarfile"
+	],
+	"tags": [
+		"security",
+		"password-recovery",
+		"cli",
+		"dictionary-attack"
+	],
+	"highlights": [
+		"Handles ZIP, RAR, 7z and TAR archives behind one interface.",
+		"Runs dictionary, brute-force and concurrent attacks, with wordlists downloaded by a bundled install script."
+	],
+	"links": {
+		"repo": "https://github.com/Life-Experimentalist/zipCracker"
+	}
+}
