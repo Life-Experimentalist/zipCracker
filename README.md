@@ -184,3 +184,7 @@ Password found: test
 In this step your goal is to check concurrently. Modern CPUs have multiple cores so we should be able to test more passwords by using multiple threads, thereby cracking the password in less time.
 
 ## Going Further this challenge create one thread per CPU core on the machine on which the cracker is running.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me).
